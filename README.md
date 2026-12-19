@@ -4,12 +4,6 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/LinkedIn-grey?style=flat-square&logo=linkedin&logoColor=white&labelColor=141415" alt=""/> <a href="https://linkedin.com/in/vaibhavi-halloli-ai">vaibhavi-halloli-ai</a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Email-grey?style=flat-square&logo=gmail&logoColor=white&labelColor=141415" alt=""/> <a href="mailto:vaibhavihalloli@gmail.com">vaibhavihalloli@gmail.com</a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Vbhhacl&style=flat-square&color=141415&label=views" alt="views"/>
-
 </div>
 
 <br>
